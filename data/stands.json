@@ -1,0 +1,114 @@
+[
+    {
+        "id": "tacos-dona-mary",
+        "nombre": "Tacos Doña Mary",
+        "categoria": "comida",
+        "descripcion": "Tacos al pastor, de suadero y de guisado hechos al momento, con salsas de la casa y tortillas de maíz recién hechas.",
+        "ubicacion": "Zona A, stand 1",
+        "horario": "12:00 a 22:00"
+    },
+    {
+        "id": "garnachas-dona-lupe",
+        "nombre": "Garnachas Doña Lupe",
+        "categoria": "comida",
+        "descripcion": "Garnachas, picadas y empanadas veracruzanas. El sábado organiza el concurso de garnachas de la feria.",
+        "ubicacion": "Zona A, stand 2",
+        "horario": "10:00 a 21:00"
+    },
+    {
+        "id": "churros-el-abuelo",
+        "nombre": "Churros El Abuelo",
+        "categoria": "comida",
+        "descripcion": "Churros recién fritos con azúcar y canela, rellenos de cajeta, chocolate o lechera.",
+        "ubicacion": "Zona A, stand 3",
+        "horario": "14:00 a 22:00"
+    },
+    {
+        "id": "cafe-de-altura",
+        "nombre": "Café de Altura",
+        "categoria": "bebidas",
+        "descripcion": "Café de la región preparado en prensa francesa, olla o espresso. Vende café en grano y molido para llevar.",
+        "ubicacion": "Zona B, stand 1",
+        "horario": "09:00 a 21:00"
+    },
+    {
+        "id": "aguas-frescas-la-fuente",
+        "nombre": "Aguas Frescas La Fuente",
+        "categoria": "bebidas",
+        "descripcion": "Aguas de horchata, jamaica, tamarindo y fruta de temporada en vaso de medio litro o de litro.",
+        "ubicacion": "Zona B, stand 2",
+        "horario": "11:00 a 20:00"
+    },
+    {
+        "id": "atole-y-champurrado",
+        "nombre": "Atole y Champurrado",
+        "categoria": "bebidas",
+        "descripcion": "Atoles de arroz, fresa y elote, champurrado espeso y pan de dulce para acompañar en las noches frías.",
+        "ubicacion": "Zona B, stand 3",
+        "horario": "16:00 a 22:00"
+    },
+    {
+        "id": "barro-y-color",
+        "nombre": "Barro y Color",
+        "categoria": "artesanias",
+        "descripcion": "Piezas de barro pintadas a mano: macetas, jarros y figuras. Imparte un taller de barro para principiantes.",
+        "ubicacion": "Zona C, stand 1",
+        "horario": "10:00 a 20:00"
+    },
+    {
+        "id": "tejidos-de-la-sierra",
+        "nombre": "Tejidos de la Sierra",
+        "categoria": "artesanias",
+        "descripcion": "Morrales, tapetes y cojines tejidos en telar de cintura por artesanas de la sierra.",
+        "ubicacion": "Zona C, stand 2",
+        "horario": "10:00 a 20:00"
+    },
+    {
+        "id": "juguetes-de-madera",
+        "nombre": "Juguetes de Madera",
+        "categoria": "artesanias",
+        "descripcion": "Baleros, trompos, yoyos y carritos de madera hechos y pintados a mano.",
+        "ubicacion": "Zona C, stand 3",
+        "horario": "11:00 a 21:00"
+    },
+    {
+        "id": "loteria-mexicana",
+        "nombre": "Lotería Mexicana",
+        "categoria": "juegos",
+        "descripcion": "Juega lotería con cantor en vivo y gana premios. Partidas cada media hora.",
+        "ubicacion": "Zona D, stand 1",
+        "horario": "12:00 a 22:00"
+    },
+    {
+        "id": "tiro-al-blanco",
+        "nombre": "Tiro al Blanco",
+        "categoria": "juegos",
+        "descripcion": "Derriba latas con pelotas de trapo y gana peluches. El domingo hay torneo por equipos.",
+        "ubicacion": "Zona D, stand 2",
+        "horario": "12:00 a 22:00"
+    },
+    {
+        "id": "pinta-caritas",
+        "nombre": "Pinta Caritas Arcoíris",
+        "categoria": "juegos",
+        "descripcion": "Pintura facial para niñas y niños con diseños de animales, superhéroes y flores. Pinturas hipoalergénicas.",
+        "ubicacion": "Zona D, stand 3",
+        "horario": "11:00 a 19:00"
+    },
+    {
+        "id": "bordados-y-rebozos",
+        "nombre": "Bordados y Rebozos",
+        "categoria": "ropa",
+        "descripcion": "Blusas bordadas a mano, rebozos y huipiles de distintas regiones del estado.",
+        "ubicacion": "Zona E, stand 1",
+        "horario": "10:00 a 20:00"
+    },
+    {
+        "id": "estampa-local",
+        "nombre": "Estampa Local",
+        "categoria": "ropa",
+        "descripcion": "Playeras, sudaderas y bolsas de tela con diseños de artistas locales. Estampan tu diseño al momento.",
+        "ubicacion": "Zona E, stand 2",
+        "horario": "11:00 a 21:00"
+    }
+]

@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* variables */
+:root {
+    --color-principal: #9c1f1a;
+    --color-oscuro: #6e1410;
+    --color-texto: #222222;
+    --color-gris: #f2f2f2;
+    --color-borde: #cccccc;
+    --espacio: 1rem;
+    --radio: 4px;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    line-height: 1.5;
+    color: var(--color-texto);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+header {
+    background-color: var(--color-principal);
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--espacio);
+}
+
+footer {
+    background-color: var(--color-gris);
+    border-top: 1px solid var(--color-borde);
+    padding: var(--espacio);
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+h1 {
+    margin-bottom: var(--espacio);
+}
+
+h2 {
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 2px solid var(--color-principal);
+}
+
+p {
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: var(--color-principal);
+}
+
+.seccion {
+    margin-bottom: 2rem;
+}
+
+.dato,
+.categoria {
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+.vacio,
+.aviso {
+    padding: var(--espacio);
+    background-color: var(--color-gris);
+    border-radius: var(--radio);
+    list-style: none;
+}
+
+/* menu */
+.titulo {
+    display: block;
+    padding: 0.75rem var(--espacio);
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header nav {
+    background-color: var(--color-oscuro);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav a {
+    display: block;
+    padding: 0.6rem var(--espacio);
+    color: white;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    background-color: var(--color-principal);
+}
+
+header nav a.activo {
+    background-color: white;
+    color: var(--color-oscuro);
+    font-weight: bold;
+}
+
+/* botones */
+.boton {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: var(--color-principal);
+    color: white;
+    border-radius: var(--radio);
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: var(--color-oscuro);
+}
+
+.btn-fav {
+    padding: 0.5rem 0.75rem;
+    background-color: white;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-fav:hover {
+    background-color: var(--color-gris);
+}
+
+/* filtros */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: var(--espacio);
+    padding-bottom: var(--espacio);
+    margin-bottom: var(--espacio);
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select {
+    padding: 0.5rem;
+    border: 1px solid #888888;
+    border-radius: var(--radio);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* stands */
+.lista-stands {
+    list-style: none;
+}
+
+.stand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--espacio);
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.stand p {
+    margin-bottom: 0;
+}
+
+/* tablas */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: var(--espacio);
+}
+
+.tabla caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.tabla th,
+.tabla td {
+    border: 1px solid var(--color-borde);
+    padding: 0.5rem;
+    text-align: left;
+}
+
+.tabla th {
+    background-color: var(--color-gris);
+}
+
+.dias {
+    list-style: none;
+    display: flex;
+    margin-bottom: var(--espacio);
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.dias a {
+    display: block;
+    padding: 0.5rem 0.8rem;
+    text-decoration: none;
+}
+
+.dias a.activo {
+    border-bottom: 3px solid var(--color-principal);
+    color: var(--color-texto);
+    font-weight: bold;
+}
+
+/* mapa */
+.mapa {
+    max-width: 500px;
+    margin-bottom: var(--espacio);
+}
+
+.lista-zonas {
+    padding-left: 1.5rem;
+    margin-bottom: var(--espacio);
+}
+
+address {
+    font-style: normal;
+}
+
+/* celular */
+@media (max-width: 480px) {
+    header nav a {
+        padding: 0.6rem 0.7rem;
+    }
+
+    .tabla th,
+    .tabla td {
+        padding: 0.3rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* tablet y compu */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .lista-stands {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 2rem;
+    }
+}

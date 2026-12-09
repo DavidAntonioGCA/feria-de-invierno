@@ -1,0 +1,20 @@
+[
+    { "id": "inauguracion", "titulo": "Inauguración de la feria", "dia": "viernes", "hora": "11:00", "lugar": "Escenario principal", "standId": null },
+    { "id": "taller-barro", "titulo": "Taller de barro para principiantes", "dia": "viernes", "hora": "13:00", "lugar": "Zona C, stand 1", "standId": "barro-y-color" },
+    { "id": "cata-cafe", "titulo": "Cata de café de altura", "dia": "viernes", "hora": "16:00", "lugar": "Zona B, stand 1", "standId": "cafe-de-altura" },
+    { "id": "son-jarocho", "titulo": "Concierto de son jarocho", "dia": "viernes", "hora": "18:00", "lugar": "Escenario principal", "standId": null },
+    { "id": "loteria-en-vivo", "titulo": "Lotería en vivo con premios", "dia": "viernes", "hora": "20:00", "lugar": "Zona D, stand 1", "standId": "loteria-mexicana" },
+
+    { "id": "carrera-costales", "titulo": "Carrera infantil de costales", "dia": "sabado", "hora": "10:00", "lugar": "Zona de juegos", "standId": null },
+    { "id": "demo-bordado", "titulo": "Demostración de bordado a mano", "dia": "sabado", "hora": "12:00", "lugar": "Zona E, stand 1", "standId": "bordados-y-rebozos" },
+    { "id": "taller-estampado", "titulo": "Taller de estampado de playeras", "dia": "sabado", "hora": "13:00", "lugar": "Zona E, stand 2", "standId": "estampa-local" },
+    { "id": "concurso-garnachas", "titulo": "Concurso de garnachas", "dia": "sabado", "hora": "14:00", "lugar": "Zona A, stand 2", "standId": "garnachas-dona-lupe" },
+    { "id": "pinta-caritas-gratis", "titulo": "Pinta caritas gratis", "dia": "sabado", "hora": "17:00", "lugar": "Zona D, stand 3", "standId": "pinta-caritas" },
+    { "id": "baile-marimba", "titulo": "Baile popular con marimba", "dia": "sabado", "hora": "19:00", "lugar": "Escenario principal", "standId": null },
+
+    { "id": "zumba-familiar", "titulo": "Clase de zumba familiar", "dia": "domingo", "hora": "10:00", "lugar": "Escenario principal", "standId": null },
+    { "id": "taller-telar", "titulo": "Taller de tejido en telar", "dia": "domingo", "hora": "12:00", "lugar": "Zona C, stand 2", "standId": "tejidos-de-la-sierra" },
+    { "id": "torneo-tiro", "titulo": "Torneo de tiro al blanco por equipos", "dia": "domingo", "hora": "15:00", "lugar": "Zona D, stand 2", "standId": "tiro-al-blanco" },
+    { "id": "champurrado-tradicional", "titulo": "Preparación de champurrado tradicional", "dia": "domingo", "hora": "17:00", "lugar": "Zona B, stand 3", "standId": "atole-y-champurrado" },
+    { "id": "clausura", "titulo": "Clausura y fuegos artificiales", "dia": "domingo", "hora": "19:30", "lugar": "Explanada central", "standId": null }
+]
